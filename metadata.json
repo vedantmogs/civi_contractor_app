@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Civi - Contractor Marketplace",
+  "description": "A secure, commission-based marketplace for civil contractors with AI-driven matching and fraud prevention.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
